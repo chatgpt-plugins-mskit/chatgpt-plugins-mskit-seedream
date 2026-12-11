@@ -1,0 +1,16 @@
+{
+  "description": "SessionStart context and configuration check for the SeedreamKit plugin",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/session-context.js\"",
+            "statusMessage": "Checking Seedream configuration"
+          }
+        ]
+      }
+    ]
+  }
+}

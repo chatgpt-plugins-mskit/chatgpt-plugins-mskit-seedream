@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "mskit-mcp-seedream": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "./server",
+        "python",
+        "-m",
+        "seedream_mcp"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      },
+      "cwd": "./"
+    }
+  }
+}

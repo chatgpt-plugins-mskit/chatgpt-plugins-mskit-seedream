@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "mskit-mcp-seedream": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "./server",
+        "python",
+        "-m",
+        "seedream_mcp"
+      ],
+      "cwd": "./",
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "mskit-seedream",
+  "version": "4.3.4",
+  "description": "A Codex plugin for Seedream image generation: a bundled MCP server provides text-to-image, image-to-image, multi-image fusion, sequential generation, layer decomposition, saved-image browsing and model capability queries, plus the mskit-seedream-image-generation skill. Credentials are configured in chat through the MCP configure tool; no install-time form fields are required.",
+  "author": {
+    "name": "Ms&Kit",
+    "url": "https://github.com/chatgpt-plugins-mskit/chatgpt-plugins-mskit-seedream"
+  },
+  "repository": "https://github.com/chatgpt-plugins-mskit/chatgpt-plugins-mskit-seedream",
+  "license": "MIT",
+  "keywords": [
+    "seedream",
+    "image-generation",
+    "volcengine",
+    "ark",
+    "mcp",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "SeedreamKit",
+    "shortDescription": "Seedream image generation tools and workflow skill for Codex",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}
