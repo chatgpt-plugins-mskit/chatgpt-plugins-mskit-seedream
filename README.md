@@ -1,0 +1,1 @@
+# chatgpt-plugins-mskit-seedream
