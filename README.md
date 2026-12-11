@@ -30,10 +30,10 @@
 
 ```bash
 codex plugin marketplace add chatgpt-plugins-mskit/chatgpt-plugins-mskit-marketplace
-codex plugin add mskit-seedream@chatgpt-plugins-mstore
+codex plugin add mskit-seedream@mskit-marketplace
 ```
 
-验证安装：`codex plugin list -m chatgpt-plugins-mstore`。
+验证安装：`codex plugin list -m mskit-marketplace`。
 
 首次使用只需在会话里说一句（把 Key 换成你自己的）：
 
